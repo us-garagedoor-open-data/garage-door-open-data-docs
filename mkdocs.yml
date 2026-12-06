@@ -1,0 +1,8 @@
+site_name: "Garage Door Repair Open Data Hub"
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - Cities:
+      - "Salem, OR": cities/salem-or-garage-door.md
